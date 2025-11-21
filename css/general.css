@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgb(230, 126, 34);
+}
+
+.cta *:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.8rem rgba(78, 51, 28, 0.538);
+}
+
+@font-face {
+  font-family: "IranYekan";
+  /* font-weight: 400; */
+  src: url("../fonts/Yekan.eot"); /* IE9 Compat Modes */
+  src: url("../fonts/Yekan.eot?#iefix") format("embedded-opentype"),
+    /* IE6-IE8 */
+      /* url('Fonts/IranYekan/IranYekan.woff2') format('woff2'), Super Modern Browsers */
+      url("../fonts/Yekan.woff") format("woff"),
+    /* Pretty Modern Browsers */ url("../fonts/Yekan.ttf") format("truetype"),
+    /* Safari, Android, iOS */ url("../fonts/Yekan.svg#svgFontName")
+      format("svg"); /* Old iOS */
+}
+
+/* ------------------------
+        GENERAL
+---------------------------*/
+
+body {
+  font-family: sans-serif;
+  line-height: 1;
+  color: #333;
+  direction: rtl;
+  font-family: IranYekan, sans-serif;
+}
+
+html {
+  /* font-size: 10px; */
+  /* 10px/16px = 0.625 * 100 = 62.5% */
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+.heading-primary,
+.heading-secondary,
+.heading-tertiary {
+  font-weight: 700;
+  color: #333;
+  letter-spacing: -0.5px;
+  /* line-height: 1.2rem; */
+}
+
+.heading-primary {
+  font-size: 5.2rem;
+  margin-bottom: 3.2rem;
+}
+
+.heading-secondary {
+  font-size: 4.4rem;
+  margin-bottom: 9.6rem;
+}
+
+.heading-tertiary {
+  font-size: 3rem;
+  margin-bottom: 3.2rem;
+}
+
+.subheading {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--primary-hover);
+  margin-bottom: 1.6rem;
+  letter-spacing: 0.75px;
+}
+
+.margin-right-sm {
+  margin-right: 1.6rem !important;
+}
+
+.margin-bottom-md {
+  margin-bottom: 4.8rem !important;
+}
+
+.btn,
+.btn:link,
+.btn:visited {
+  font-size: 2rem;
+  text-decoration: none;
+  padding: 1.6rem 3.2rem;
+  border-radius: 9px;
+  transition: all 0.3s;
+  font-weight: 500;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.btn--full:link,
+.btn--full:visited {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.btn--outline:link,
+.btn--outline:visited {
+  background-color: #fff;
+  color: #333;
+  margin-right: 0;
+}
+
+.btn--full:hover,
+.btn--full:active {
+  background-color: var(--primary-hover);
+}
+
+.btn--outline:hover,
+.btn--outline:active {
+  background-color: #fdf2e9;
+  box-shadow: inset 0 0 0 3px #fff; /* TIPP!!! */
+  /* margin-right: 5rem; */
+}
+
+.grid {
+  display: grid;
+  row-gap: 9.6rem;
+  column-gap: 6.4rem;
+}
+
+.grid:not(:last-child) {
+  margin-bottom: 9.6rem;
+}
+
+.grid--2-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--4-cols {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid--5-cols {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-center-v {
+  align-items: center;
+}
+
+.container {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 0 3.2rem;
+}
+
+strong {
+  font-weight: 1000;
+}
+
+.center-text {
+  text-align: center !important;
+}
+
+.link:link,
+.link:visited {
+  color: var(--primary);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  transition: all 0.2s;
+  padding-bottom: 0.2rem;
+  display: inline-block;
+}
+
+.link:hover,
+.link:active {
+  border-bottom: 1px solid transparent;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.list-icon {
+  width: 3rem;
+  height: 3rem;
+  color: var(--primary);
+}
+
+.list-item {
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
